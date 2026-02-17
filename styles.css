@@ -15,7 +15,7 @@ body {
   font-family: Arial, sans-serif;
 }
 
-.container {
+#animal-photos {
   width: 85%;
   margin: 40px auto;
   background: #555;
@@ -24,7 +24,7 @@ body {
   text-align: center;
 }
 
-h1 {
+#photo-heading {
   color: white;
   font-size: 40px;
   margin-bottom: 40px;
@@ -33,9 +33,9 @@ h1 {
 
 .holder {
   display: flex;
-  flex-wrap: wrap;              /* Prevent squashing */
-  justify-content: space-evenly;/* Even spacing */
-  gap: 30px;                    /* Space between rows */
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  gap: 30px;
 }
 
 .holder img {
@@ -43,9 +43,4 @@ h1 {
   height: 220px;
   object-fit: cover;
   border-radius: 20px;
-  transition: transform 0.3s ease;
-}
-
-.holder img:hover {
-  transform: scale(1.05);
 }
