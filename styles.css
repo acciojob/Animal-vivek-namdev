@@ -1,1 +1,51 @@
-/*  your css code here. If applicable */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: repeating-linear-gradient(
+    45deg,
+    #222,
+    #222 10px,
+    #2a2a2a 10px,
+    #2a2a2a 20px
+  );
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  width: 85%;
+  margin: 40px auto;
+  background: #555;
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+}
+
+h1 {
+  color: white;
+  font-size: 40px;
+  margin-bottom: 40px;
+  letter-spacing: 3px;
+}
+
+.holder {
+  display: flex;
+  flex-wrap: wrap;              /* Prevent squashing */
+  justify-content: space-evenly;/* Even spacing */
+  gap: 30px;                    /* Space between rows */
+}
+
+.holder img {
+  width: 300px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 20px;
+  transition: transform 0.3s ease;
+}
+
+.holder img:hover {
+  transform: scale(1.05);
+}
